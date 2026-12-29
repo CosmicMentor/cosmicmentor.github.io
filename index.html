@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090f18">
+  <meta name="description" content="Sheraz Ali, Staff Software Engineer and Unity Technical Lead. Explore my work in Unity architecture, multiplayer, live content, performance, and technical leadership.">
+  <title>Sheraz Ali — Unity Technical Lead</title>
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="#top"><img src="assets/icon.svg" alt="" width="34" height="34"><span>Sheraz Ali</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#expertise">Expertise</a>
+        <a href="#about">About</a>
+        <a class="nav-github" href="https://github.com/CosmicMentor">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero shell" id="top" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="eyebrow role"><span class="role-mark"></span> Staff Software Engineer</p>
+        <h1 id="hero-title">Sheraz <span>Ali.</span></h1>
+        <p class="hero-role">Unity Technical Lead</p>
+        <p class="hero-intro">I build reusable Unity systems, lead multiplayer client development, and help engineering teams ship across platforms.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#expertise">Explore my expertise <span aria-hidden="true">↓</span></a>
+          <a class="button secondary" href="#about">About me</a>
+        </div>
+      </div>
+      <figure class="hero-art" aria-hidden="true">
+        <img src="assets/systems-hero.jpg" alt="" width="1254" height="1254" fetchpriority="high">
+      </figure>
+    </section>
+
+    <section class="shell expertise" id="expertise" aria-labelledby="expertise-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Expertise</p>
+          <h2 id="expertise-title">My skills map</h2>
+        </div>
+        <p class="map-help" id="map-help">Select a node to explore each discipline.</p>
+      </div>
+      <div class="skills-layout">
+        <div class="skill-map" role="group" aria-label="Expertise areas" aria-describedby="map-help" hidden>
+          <svg class="map-lines" viewBox="0 0 600 390" preserveAspectRatio="none" aria-hidden="true">
+            <path class="map-orbit" d="M300 76 474 156 408 304 192 304 126 156Z"/>
+            <path data-edge="architecture" d="M300 195V76"/>
+            <path data-edge="multiplayer" d="M300 195 474 156"/>
+            <path data-edge="content" d="M300 195 408 304"/>
+            <path data-edge="performance" d="M300 195 192 304"/>
+            <path data-edge="leadership" d="M300 195 126 156"/>
+          </svg>
+          <div class="map-center" aria-hidden="true"><img src="assets/icon.svg" alt="" width="52" height="52"><span>Unity</span></div>
+          <button class="node node-architecture" type="button" data-skill="architecture" aria-controls="skill-architecture" aria-pressed="true"><span aria-hidden="true">◇</span> Architecture</button>
+          <button class="node node-multiplayer" type="button" data-skill="multiplayer" aria-controls="skill-multiplayer" aria-pressed="false"><span aria-hidden="true">⇄</span> Multiplayer</button>
+          <button class="node node-content" type="button" data-skill="content" aria-controls="skill-content" aria-pressed="false"><span aria-hidden="true">▤</span> Live content</button>
+          <button class="node node-performance" type="button" data-skill="performance" aria-controls="skill-performance" aria-pressed="false"><span aria-hidden="true">⌁</span> Performance</button>
+          <button class="node node-leadership" type="button" data-skill="leadership" aria-controls="skill-leadership" aria-pressed="false"><span aria-hidden="true">✳</span> Leadership</button>
+        </div>
+        <div class="skill-details">
+          <p class="sr-only" id="skill-announcement" role="status"></p>
+          <article class="skill-detail" id="skill-architecture" aria-labelledby="title-architecture">
+            <h3 id="title-architecture">Gameplay architecture</h3>
+            <p>I design reusable Unity frameworks with extension points that let teams add mechanics and features without changing core systems.</p>
+            <ul><li>Modular gameplay and feature architecture</li><li>Unity editor extensions and custom tooling</li><li>C# systems design</li></ul>
+          </article>
+          <article class="skill-detail" id="skill-multiplayer" aria-labelledby="title-multiplayer">
+            <h3 id="title-multiplayer">Multiplayer engineering</h3>
+            <p>I build client-side networking for cross-platform multiplayer and develop local multiplayer systems for shared devices.</p>
+            <ul><li>Client-server gameplay and online cross-play</li><li>LAN connectivity</li><li>Split-screen and shared-device multiplayer</li></ul>
+          </article>
+          <article class="skill-detail" id="skill-content" aria-labelledby="title-content">
+            <h3 id="title-content">Live content pipelines</h3>
+            <p>I design pipelines that let teams deliver remote assets and content updates after release.</p>
+            <ul><li>Unity Addressables and asset organization</li><li>Custom backend integration</li><li>Dynamic content delivery for live operations</li></ul>
+          </article>
+          <article class="skill-detail" id="skill-performance" aria-labelledby="title-performance">
+            <h3 id="title-performance">Cross-platform performance</h3>
+            <p>I profile and optimize Unity projects for mobile, Windows, Xbox, and WebGL.</p>
+            <ul><li>Frame-time and memory profiling</li><li>Shader and rendering optimization</li><li>UI responsiveness and asset loading</li></ul>
+          </article>
+          <article class="skill-detail" id="skill-leadership" aria-labelledby="title-leadership">
+            <h3 id="title-leadership">Technical leadership</h3>
+            <p>I set technical direction, resolve engineering blockers, and mentor developers as they take ownership of larger systems.</p>
+            <ul><li>Architecture and implementation reviews</li><li>Hands-on debugging and technical direction</li><li>Mentoring across engineering teams</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell about" id="about" aria-labelledby="about-title">
+      <div class="about-copy">
+        <p class="eyebrow">About me</p>
+        <h2 id="about-title">Hi, I’m Sheraz.</h2>
+        <p>I’m a Staff Software Engineer and Unity Technical Lead based in Gujrat, Pakistan. My work spans engine-side development, tooling, and live content delivery. I stay hands-on with the code while helping teams make technical decisions they can maintain after release.</p>
+        <ul class="stack" aria-label="Core tools"><li>Unity</li><li>C#</li><li>.NET</li><li>C++</li></ul>
+        <p class="local-clock" id="clock" hidden><span class="clock-dot" aria-hidden="true"></span> Gujrat, Pakistan <time id="local-time"></time></p>
+      </div>
+      <aside class="github-card" aria-labelledby="github-title">
+        <div class="github-heading">
+          <h3 id="github-title">GitHub</h3>
+          <a href="https://github.com/CosmicMentor">@CosmicMentor <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="github-live" hidden>
+          <dl class="github-stats">
+            <div><dt>Public repos</dt><dd id="public-repos">—</dd></div>
+            <div><dt>Followers</dt><dd id="followers">—</dd></div>
+          </dl>
+          <div class="github-footer">
+            <p class="github-status" id="github-status" role="status"></p>
+            <button type="button" id="github-refresh" aria-label="Refresh GitHub stats" title="Refresh GitHub stats">↻</button>
+          </div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="shell footer">
+    <a class="brand" href="#top"><img src="assets/icon.svg" alt="" width="29" height="29"> Sheraz Ali</a>
+    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+  </footer>
+</body>
+</html>
