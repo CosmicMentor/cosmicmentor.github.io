@@ -38,9 +38,73 @@
           <a class="button secondary" href="#about">About me</a>
         </div>
       </div>
-      <figure class="hero-art" aria-hidden="true">
-        <img src="assets/systems-hero.jpg" alt="" width="1254" height="1254" fetchpriority="high">
-      </figure>
+      <div class="systems-stack" hidden>
+        <div class="stack-heading">
+          <h2 class="eyebrow" id="stack-title">Unity systems stack</h2>
+          <a class="stack-github" href="#github-card">
+            <span class="stack-status-dot" aria-hidden="true"></span>
+            <span id="stack-github-status">GitHub · connecting</span>
+          </a>
+        </div>
+        <div class="stack-stage" role="group" aria-labelledby="stack-title" aria-describedby="stack-help">
+          <svg class="stack-definitions" width="0" height="0" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="stack-glass" x2="0" y2="1">
+                <stop stop-color="#203a49"/>
+                <stop offset="1" stop-color="#101e2c"/>
+              </linearGradient>
+              <linearGradient id="stack-glass-active" x2="0" y2="1">
+                <stop stop-color="#2c706d"/>
+                <stop offset="1" stop-color="#183f47"/>
+              </linearGradient>
+              <linearGradient id="stack-edge" x2="0" y2="1">
+                <stop stop-color="#243d4a"/>
+                <stop offset="1" stop-color="#111e2c"/>
+              </linearGradient>
+              <g id="stack-board">
+                <path class="board-edge" d="M6 56 230 110 454 56V69L230 123 6 69Z"/>
+                <path class="board-face" d="M6 56 230 2 454 56 230 110Z"/>
+                <path class="board-inset" d="M32 56 230 8 428 56 230 104Z"/>
+                <path class="board-traces" d="M45 56H117L154 66H194M72 46H124L157 54H192M110 36H152L184 44H206M156 25H191L209 31V44M415 56H343L306 66H266M388 46H336L303 54H268M350 36H308L276 44H254M304 25H269L251 31V44"/>
+                <path class="board-signal" pathLength="100" d="M45 56H117L154 66H194H266L306 66H343L415 56"/>
+                <g class="board-terminal">
+                  <circle cx="45" cy="56" r="2.5"/><circle cx="72" cy="46" r="2"/>
+                  <circle cx="110" cy="36" r="2"/><circle cx="415" cy="56" r="2.5"/>
+                  <circle cx="388" cy="46" r="2"/><circle cx="350" cy="36" r="2"/>
+                </g>
+              </g>
+            </defs>
+          </svg>
+          <div class="stack-floor" aria-hidden="true"></div>
+          <div class="stack-rail stack-rail-start" aria-hidden="true"></div>
+          <div class="stack-rail stack-rail-end" aria-hidden="true"></div>
+          <button class="stack-layer" type="button" data-skill="architecture" data-summary="Modular Unity frameworks, editor tooling, and C# systems design." aria-controls="stack-readout" aria-pressed="true" style="--depth: 0">
+            <svg viewBox="0 0 460 126" preserveAspectRatio="none" aria-hidden="true" focusable="false"><use href="#stack-board"/></svg>
+            <span>Architecture</span>
+          </button>
+          <button class="stack-layer" type="button" data-skill="multiplayer" data-summary="Client networking for online cross-play, LAN, and split-screen." aria-controls="stack-readout" aria-pressed="false" style="--depth: 1">
+            <svg viewBox="0 0 460 126" preserveAspectRatio="none" aria-hidden="true" focusable="false"><use href="#stack-board"/></svg>
+            <span>Multiplayer</span>
+          </button>
+          <button class="stack-layer" type="button" data-skill="content" data-summary="Addressables, backend integration, and remote asset delivery." aria-controls="stack-readout" aria-pressed="false" style="--depth: 2">
+            <svg viewBox="0 0 460 126" preserveAspectRatio="none" aria-hidden="true" focusable="false"><use href="#stack-board"/></svg>
+            <span>Live content</span>
+          </button>
+          <button class="stack-layer" type="button" data-skill="performance" data-summary="Frame-time, memory, and shader optimization across platforms." aria-controls="stack-readout" aria-pressed="false" style="--depth: 3">
+            <svg viewBox="0 0 460 126" preserveAspectRatio="none" aria-hidden="true" focusable="false"><use href="#stack-board"/></svg>
+            <span>Performance</span>
+          </button>
+          <button class="stack-layer" type="button" data-skill="leadership" data-summary="Technical direction, architecture reviews, and hands-on mentoring." aria-controls="stack-readout" aria-pressed="false" style="--depth: 4">
+            <svg viewBox="0 0 460 126" preserveAspectRatio="none" aria-hidden="true" focusable="false"><use href="#stack-board"/></svg>
+            <span>Leadership</span>
+          </button>
+        </div>
+        <div class="stack-readout" id="stack-readout" role="status">
+          <strong id="stack-skill-title"></strong>
+          <span id="stack-skill-summary"></span>
+        </div>
+        <p class="sr-only" id="stack-help">Choose a layer to preview a skill. The full skills map below follows your selection.</p>
+      </div>
     </section>
 
     <section class="shell expertise" id="expertise" aria-labelledby="expertise-title">
@@ -107,7 +171,7 @@
         <ul class="stack" aria-label="Core tools"><li>Unity</li><li>C#</li><li>.NET</li><li>C++</li></ul>
         <p class="local-clock" id="clock" hidden><span class="clock-dot" aria-hidden="true"></span> Gujrat, Pakistan <time id="local-time"></time></p>
       </div>
-      <aside class="github-card" aria-labelledby="github-title">
+      <aside class="github-card" id="github-card" aria-labelledby="github-title">
         <div class="github-heading">
           <h3 id="github-title">GitHub</h3>
           <a href="https://github.com/CosmicMentor">@CosmicMentor <span aria-hidden="true">↗</span></a>
